@@ -77,3 +77,9 @@ Hier heb ik mijn eerste Hi-fi design uitgewerkt in Figma. Ik heb dit ontworpen z
 
 ![image](https://user-images.githubusercontent.com/112856590/193772319-4400c63e-0724-4d3f-81f2-46da776daacf.png)
 
+## Bouwen
+
+**Hier mijn eerste overzichtpagina van de stekjes-bieb  **
+
+
+![image](https://user-images.githubusercontent.com/112856590/193775516-f0598ddc-45ae-4a13-bb72-549ec8129294.png)
