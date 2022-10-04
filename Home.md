@@ -79,7 +79,7 @@ Hier heb ik mijn eerste Hi-fi design uitgewerkt in Figma. Ik heb dit ontworpen z
 
 ## Bouwen
 
-**Hier mijn eerste overzichtpagina van de stekjes-bieb:**
+Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scroll-snap functie toegevoegd:
 
 
 ![image](https://user-images.githubusercontent.com/112856590/193775516-f0598ddc-45ae-4a13-bb72-549ec8129294.png)
