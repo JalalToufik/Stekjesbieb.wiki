@@ -83,3 +83,7 @@ Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scr
 
 
 ![image](https://user-images.githubusercontent.com/112856590/193775516-f0598ddc-45ae-4a13-bb72-549ec8129294.png)
+
+## Testen
+
+Ik heb een prototype uitgewerkt van mijn ontwerp in Figma en heb dit getest met een klasgenoot om te kijken 
