@@ -133,9 +133,6 @@ Hier heb ik mijn navigatie structuur geschetst in het kort, hoe de gebruiker een
 
 ![image](https://user-images.githubusercontent.com/112856590/193770090-f97b442c-484e-4ef4-9abe-5ef884990557.png)
 
-**Versie 2: Wire-flow schets:**
-
-![image](https://user-images.githubusercontent.com/112856590/195303216-66cef260-79de-410e-865f-596bfd637553.png)
 
 
 **Hi-Fi Wireframe**
@@ -144,6 +141,11 @@ Hier heb ik mijn eerste Hi-fi design uitgewerkt in Figma. Ik heb dit ontworpen z
 
 
 ![image](https://user-images.githubusercontent.com/112856590/193772319-4400c63e-0724-4d3f-81f2-46da776daacf.png)
+
+**Versie 2: Hi-Fi Wireframe**
+
+![image](https://user-images.githubusercontent.com/112856590/195303216-66cef260-79de-410e-865f-596bfd637553.png)
+
 
 ## Bouwen
 
