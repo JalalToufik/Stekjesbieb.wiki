@@ -159,6 +159,8 @@ Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scr
 Hier onder is mijn eind versie van mijn overzichtpagina.
 
 ![image](https://user-images.githubusercontent.com/112856590/195306077-0d12b7d7-3f31-4367-99e8-98dedf4cda70.png)
+![image](https://user-images.githubusercontent.com/112856590/195309073-b9161f07-76b0-4579-aa4c-b50c163cfd70.png)
+![image](https://user-images.githubusercontent.com/112856590/195309327-6c0e81b8-4f6e-49ec-a5a9-38965f545b82.png)
 
 
 ## Testen
