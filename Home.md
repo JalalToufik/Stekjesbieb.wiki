@@ -149,6 +149,11 @@ Hier heb ik mijn versie 2 gemaakt van mijn Hi-Fi design. Ik heb hier beetje de k
 ![image](https://user-images.githubusercontent.com/112856590/195303216-66cef260-79de-410e-865f-596bfd637553.png)
 
 
+Ik heb eerst mijn prototype getest van van mijn ontwerp in Figma en heb dit getest met een klasgenoot om te kijken hoe zij het ervaren.
+
+![image](https://user-images.githubusercontent.com/112856590/195314528-88a6c984-826c-462f-9573-9e29b44e81e0.png)
+
+
 ## Bouwen
 
 Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scroll-snap functie toegevoegd:
@@ -166,4 +171,5 @@ Hier onder is mijn uitgewerkte versie-2 van mijn Mobile versie.
 
 ## Testen
 
-Ik heb een prototype uitgewerkt van mijn ontwerp in Figma en heb dit getest met een klasgenoot om te kijken 
+
+
