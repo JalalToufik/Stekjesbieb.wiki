@@ -156,11 +156,13 @@ Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scr
 
 ![image](https://user-images.githubusercontent.com/112856590/193775516-f0598ddc-45ae-4a13-bb72-549ec8129294.png)
 
-Hier onder is mijn eind versie van mijn overzichtpagina.
+Hier onder is mijn uitgewerkte versie-2 van mijn Mobile versie.
 
 ![image](https://user-images.githubusercontent.com/112856590/195306077-0d12b7d7-3f31-4367-99e8-98dedf4cda70.png)
 ![image](https://user-images.githubusercontent.com/112856590/195309073-b9161f07-76b0-4579-aa4c-b50c163cfd70.png)
 ![image](https://user-images.githubusercontent.com/112856590/195309638-543d8e4a-798c-4869-bbcc-ce920dc95ed7.png)
+![image](https://user-images.githubusercontent.com/112856590/195310319-b0b2be9b-9963-4515-90fa-1cb6f1b46502.png)
+
 
 ## Testen
 
