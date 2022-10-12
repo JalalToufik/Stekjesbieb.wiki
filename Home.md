@@ -105,6 +105,11 @@ Hier is mijn flowchart schets, waarbij nog wel ruimte voor verbetering in zit, m
 ![image](https://user-images.githubusercontent.com/112856590/193769423-f3968ee0-55ee-40a4-89b1-cbf2919b5800.png)
 
 
+De opdrachtgever gaf aan om zo min mogelijk privé informatie te vragen aan de gebruiker, dus ik ga geen gebruiker informatie vragen en alleen focus zetten op informatie van het stekje.
+
+![image](https://user-images.githubusercontent.com/112856590/195302198-192e9ac2-9943-4d5b-a89a-14f3bf9b7bc2.png)
+
+
 **layout ideeën schetsen:**
 
 Ik heb hier 8 verschillende lay-outs geschetst om alvast een beetje een idee te creëren, hoe ik het wil vormgeven.
@@ -127,6 +132,10 @@ Hier is mijn breakdown schets van het ontwerp dat ik heb gebaseerd van mijn vori
 Hier heb ik mijn navigatie structuur geschetst in het kort, hoe de gebruiker een stekje kan ruilen via het platform.
 
 ![image](https://user-images.githubusercontent.com/112856590/193770090-f97b442c-484e-4ef4-9abe-5ef884990557.png)
+
+**Versie 2: Wire-flow schets:**
+
+![image](https://user-images.githubusercontent.com/112856590/195303216-66cef260-79de-410e-865f-596bfd637553.png)
 
 
 **Hi-Fi Wireframe**
