@@ -144,6 +144,8 @@ Hier heb ik mijn eerste Hi-fi design uitgewerkt in Figma. Ik heb dit ontworpen z
 
 **Versie 2: Hi-Fi Wireframe**
 
+Hier heb ik mijn versie 2 gemaakt van mijn Hi-Fi design. Ik heb hier beetje de kleuren toegepast die ik wil implementeren.
+
 ![image](https://user-images.githubusercontent.com/112856590/195303216-66cef260-79de-410e-865f-596bfd637553.png)
 
 
@@ -153,6 +155,11 @@ Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scr
 
 
 ![image](https://user-images.githubusercontent.com/112856590/193775516-f0598ddc-45ae-4a13-bb72-549ec8129294.png)
+
+Hier onder is mijn eind versie van mijn overzichtpagina.
+
+![image](https://user-images.githubusercontent.com/112856590/195306077-0d12b7d7-3f31-4367-99e8-98dedf4cda70.png)
+
 
 ## Testen
 
