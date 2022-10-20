@@ -173,9 +173,29 @@ Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scr
 
 **Versie-2**
 
-Hier onder is mijn uitgewerkte versie-2 van mijn Mobile versie.
+Hier onder is mijn uitgewerkte versie-2 van mijn Mobile versie. Zoals te zien heb ik mijn feedback toegepast in mijn ontwerp en wat veranderingen heb toegepast.  
 
 ![image](https://user-images.githubusercontent.com/112856590/195315697-17df04b3-62e2-4ac8-94bd-6b729bb91213.png)
+
+**Feedback**
+
+* Opdrachtgever was heel enthousiast er over en vond het mooi dat ik een mobile versie had aangezien de meesten werken via hun mobiel.
+
+### Eind resultaat
+***
+
+**Mijn Desktop versie**
+
+Hieronder is mijn desktop versie te zien, die ik praktisch helemaal heb veranderd betreft vormgeving, (Dit is omdat ik het persoonlijk te saai en simpel er uit vond zien toen ik aan mijn desktop-versie begon). 
+
+Zoals je ziet heb ik meer gebruik gemaakt van witruimte en afbeeldingen van planten/natuur gebruikt als achtergrond. Dit gaf een veel strakker effect. 
+
+![image](https://user-images.githubusercontent.com/112856590/196940388-8fdf4732-10a5-424c-9f1e-cfc2d8e7c06c.png)
+
+![image](https://user-images.githubusercontent.com/112856590/196961788-356542a7-066d-4eb7-b899-4fa5008b6603.png) ![image](https://user-images.githubusercontent.com/112856590/196961968-dd53ea00-d317-4888-a3b4-8620afc4f7ec.png) ![image](https://user-images.githubusercontent.com/112856590/196962352-e2a3b87f-2129-417f-8be4-bf1e62a0a488.png)
+
+
+
 
 ## Testen
 
