@@ -144,22 +144,34 @@ Hier heb ik mijn eerste Hi-fi design uitgewerkt in Figma. Ik heb dit ontworpen z
 
 **Versie 2: Hi-Fi Wireframe**
 
-Hier heb ik mijn versie 2 gemaakt van mijn Hi-Fi design. Ik heb hier beetje de kleuren toegepast die ik wil implementeren.
+Hier heb ik mijn versie 2 gemaakt van mijn Hi-Fi design (Dit heb ik gemaakt aan de hand van de feedback van de opdrachtgever. Ik heb hier meer groene kleuren toegepast, aangezien zij meer groen wilde terug zien. 
 
 ![image](https://user-images.githubusercontent.com/112856590/195303216-66cef260-79de-410e-865f-596bfd637553.png)
 
 
-Ik heb eerst mijn prototype getest van van mijn ontwerp in Figma en heb dit getest met een klasgenoot om te kijken hoe zij het ervaren.
+
+**Mijn eerste Test**
+
+Ik heb eerst mijn prototype getest van van mijn ontwerp in Figma en heb dit getest met een klasgenoot om te kijken hoe zij het ervaren. De flow was aardig duidelijk, maar ze wisten eigenlijk niet wat een stekjes-bieb was en met overleg met de opdracht gever hebben we een nieuwe naam bedacht: Plant Swap.
 
 ![image](https://user-images.githubusercontent.com/112856590/195314528-88a6c984-826c-462f-9573-9e29b44e81e0.png)
 
 
+
 ## Bouwen
 
-Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scroll-snap functie toegevoegd:
+**Versie 1:**
 
+Hier mijn eerste versie van de overzichtpagina gerealiseerd in html, met een scroll-snap functie toegevoegd (Heb dit gebouwd na mijn eerste Figma versie):
 
 ![image](https://user-images.githubusercontent.com/112856590/193775516-f0598ddc-45ae-4a13-bb72-549ec8129294.png)
+
+**Feedback** 
+* De (scroll-snap) is onnodig, laat de  gebruiker gewoon lekker door de pagina scrollen.
+* Beter geen knoppen op de footer alsof het een App is, maak de afbeeldingen klik baar of voeg knoppen aan de header toe.
+
+
+**Versie-2**
 
 Hier onder is mijn uitgewerkte versie-2 van mijn Mobile versie.
 
