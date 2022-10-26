@@ -150,14 +150,6 @@ Hier heb ik mijn versie 2 gemaakt van mijn Hi-Fi design (Dit heb ik gemaakt aan 
 
 
 
-**Mijn eerste Test**
-
-Ik heb eerst mijn prototype getest van van mijn ontwerp in Figma en heb dit getest met een klasgenoot om te kijken hoe zij het ervaren. De flow was aardig duidelijk, maar ze wisten eigenlijk niet wat een stekjes-bieb was en met overleg met de opdracht gever hebben we een nieuwe naam bedacht: Plant Swap.
-
-![image](https://user-images.githubusercontent.com/112856590/195314528-88a6c984-826c-462f-9573-9e29b44e81e0.png)
-
-
-
 ## Bouwen
 
 **Versie 1:**
@@ -195,9 +187,18 @@ Zoals je ziet heb ik meer gebruik gemaakt van witruimte en afbeeldingen van plan
 ![image](https://user-images.githubusercontent.com/112856590/196961788-356542a7-066d-4eb7-b899-4fa5008b6603.png) ![image](https://user-images.githubusercontent.com/112856590/196961968-dd53ea00-d317-4888-a3b4-8620afc4f7ec.png) ![image](https://user-images.githubusercontent.com/112856590/196962352-e2a3b87f-2129-417f-8be4-bf1e62a0a488.png)
 
 
-
-
 ## Testen
 
+
+**User Test**
+
+Ik heb eerst mijn prototype getest van van mijn ontwerp in Figma en heb dit getest met een klasgenoot om te kijken hoe zij het ervaren. De flow was aardig duidelijk, maar ze wisten eigenlijk niet wat een stekjes-bieb was en met overleg met de opdracht gever hebben we een nieuwe naam bedacht: Plant Swap.
+
+![image](https://user-images.githubusercontent.com/112856590/195314528-88a6c984-826c-462f-9573-9e29b44e81e0.png)
+
+
+**HTML-validate Test**
+
+![image](https://user-images.githubusercontent.com/112856590/197994932-da4509ea-65c0-49e5-8b7f-27206710e50c.png)
 
 
