@@ -199,6 +199,22 @@ Ik heb eerst mijn prototype getest van van mijn ontwerp in Figma en heb dit gete
 
 **HTML-validate Test**
 
+Ik heb mijn html door de validator gebracht om te testen of ik wat foutmeldingen heb. 
+
 ![image](https://user-images.githubusercontent.com/112856590/197994932-da4509ea-65c0-49e5-8b7f-27206710e50c.png)
+
+Zoals te zien zijn er nog wat verbeterpunten in mijn code die ik ook gelijk heb toegepast:
+
+* An img element must have an alt attribute
+* On element [img]:Illegal character in path segment: space is not allowed.
+
+**Responsive Test**
+
+Mijn website is nog niet helemaal responsive, ik heb ook alleen een mobile design en een desktop design, die ook nog zeker wat verbeterpunten hebben. 
+
+Hieronder zie je wat er gebeurt bij zo een breakpoint.
+
+![image](https://user-images.githubusercontent.com/112856590/197997020-2bcd1fb5-4b6c-4ac7-b157-3fd31274c8f7.png)
+
 
 
